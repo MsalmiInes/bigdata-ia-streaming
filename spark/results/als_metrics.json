@@ -19,13 +19,13 @@
     "moyenne par utilisateur": 0.8297694408196963,
     "biais utilisateur + film": 0.8318999756982399
   },
-  "bench_fit_seconds": 17.8,
+  "bench_fit_seconds": 19.5,
   "bench_fit_params": {
     "rank": 12,
     "regParam": 0.1,
     "maxIter": 10
   },
-  "cv_seconds": 209.3,
+  "cv_seconds": 240.9,
   "cv_grid": [
     {
       "rank": 12,
@@ -113,7 +113,7 @@
     }
   },
   "lift_vs_random": 3.4541093589297818,
-  "final_fit_seconds": 6.3,
+  "final_fit_seconds": 9.1,
   "checks": {
     "ALS meilleur que toutes les baselines (RMSE)": true,
     "ALS meilleur que le hasard (Precision@K)": true,

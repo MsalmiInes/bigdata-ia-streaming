@@ -7,3 +7,5 @@ __pycache__/
 logs/
 pig_*.log
 bench/tmp/
+node_modules/
+dashboard/dist/

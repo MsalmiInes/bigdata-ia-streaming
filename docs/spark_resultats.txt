@@ -24,8 +24,8 @@ Classement des films (film pertinent = note >= 4.0) :
   -> ALS : 3.5 fois meilleur que le hasard (Precision@5)
 
 Temps (reference pour le benchmark de la phase 8) :
-  entrainement ALS {'rank': 12, 'regParam': 0.1, 'maxIter': 10} : 17.8 s | executeurs : 1
-  validation croisee (9 combinaisons x 3 plis) : 209.3 s
+  entrainement ALS {'rank': 12, 'regParam': 0.1, 'maxIter': 10} : 19.5 s | executeurs : 1
+  validation croisee (9 combinaisons x 3 plis) : 240.9 s
   [OK] ALS meilleur que toutes les baselines (RMSE)
   [OK] ALS meilleur que le hasard (Precision@K)
   [OK] ALS meilleur que 'plus populaires' (Precision@K)
